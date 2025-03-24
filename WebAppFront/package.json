@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "script.js",
   "scripts": {
-    "build": "react-scripts build"
+    "build": "node init && react-scripts build"
   },
   "keywords": [],
   "author": "",
