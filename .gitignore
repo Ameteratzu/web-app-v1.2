@@ -5,3 +5,5 @@
 /EZE_TECN_PROYECTO_SIGEMAD/DGPCE.Sigemad/DGPCE.Sigemad.API/appsettings.Development.json
 /EZE_TECN_PROYECTO_SIGEMAD/BasesDatos/Execute_scripts/config.ini
 /.vs/GIT/v17
+config.bat
+node_modules
